@@ -1,0 +1,12 @@
+# Wellsville, PA ZIP Code: 17365 (Map)
+
+> The ZIP code for Wellsville, PA is 17365, in York County. 2,897 people live in it.
+
+## At a glance
+
+1. The ZIP code for Wellsville, PA is 17365, in York County. 2,897 people live in it.
+2. What is the ZIP code for Wellsville, PA? 17365.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/wellsville-pa](https://www.aptologia.com/us/zip-codes/wellsville-pa)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
